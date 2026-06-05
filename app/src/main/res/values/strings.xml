@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Smart Petrol Cost Calculator</string>
+    <string name="title_home">Calculator</string>
+    <string name="title_about">Developer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+
+    <string name="petrol_type">Select Petrol Type</string>
+    <string name="petrol_price">Current Price (RM/Liter)</string>
+    <string name="fuel_usage">Amount to Refuel (Liters)</string>
+    <string name="budi_madani_eligibility">Apply BUDI MADANI Rebate?</string>
+    <string name="eligible_yes">Yes, I am eligible</string>
+    <string name="eligible_no">No</string>
+    <string name="calculate">Calculate Cost</string>
+
+    <string name="total_cost">Base Petrol Cost: RM %.2f</string>
+    <string name="budi_rebate">BUDI MADANI Rebate: -RM %.2f</string>
+    <string name="final_amount_label">ESTIMATED TOTAL COST</string>
+    <string name="total_saving">RM %.2f</string>
+
+    <string name="error_empty_price">Please enter petrol price</string>
+    <string name="error_empty_usage">Please enter fuel usage</string>
+
+    <string name="author_name">Author : Afiqah Sallehudin</string>
+    <string name="matric_number">Matrix No : 2024738597</string>
+    <string name="course_code">Course : ICT602</string>
+    <string name="copyright_text">©️ 2026 Smart Petrol Cost Calculator. All rights reserved.</string>
+    <string name="github_url">https://github.com/2024738597-del/budi.git</string>
+    <string name="view_github">View GitHub Repository</string>
+</resources>

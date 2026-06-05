@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="petrol_types">
+        <item>RON95</item>
+        <item>RON97</item>
+        <item>Diesel</item>
+    </string-array>
+</resources>
